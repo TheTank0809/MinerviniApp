@@ -420,6 +420,18 @@
    "score": 40,
    "bucket": "AVOID",
    "price": 1042.47
+  },
+  {
+   "date": "2026-11-27",
+   "score": null,
+   "bucket": null,
+   "price": 1128.64
+  },
+  {
+   "date": "2026-11-28",
+   "score": 40,
+   "bucket": "AVOID",
+   "price": 1128.64
   }
  ],
  "price_backfilled": true
