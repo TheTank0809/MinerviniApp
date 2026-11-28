@@ -1,7 +1,25 @@
 {
- "generated_at": "2026-11-21T18:07:53.216873Z",
+ "generated_at": "2026-11-28T17:43:46.499777Z",
  "sample": false,
  "screens": [
+  {
+   "universe": "india-nifty",
+   "screen": "nifty100",
+   "label": "Nifty 100",
+   "short": "N100",
+   "universe_label": "India-Nifty",
+   "counts": {
+    "active": 100,
+    "new": 0,
+    "removed_from_index": 0,
+    "errors": 0
+   },
+   "groups": [],
+   "regime": {
+    "label": "CONFIRMED_UPTREND",
+    "score": 5
+   }
+  },
   {
    "universe": "global",
    "screen": "growth-screener",
@@ -51,24 +69,6 @@
    "regime": {
     "label": "CONFIRMED_UPTREND",
     "score": 5
-   }
-  },
-  {
-   "universe": "india-nifty",
-   "screen": "nifty100",
-   "label": "Nifty 100",
-   "short": "N100",
-   "universe_label": "India-Nifty",
-   "counts": {
-    "active": 100,
-    "new": 0,
-    "removed_from_index": 0,
-    "errors": 0
-   },
-   "groups": [],
-   "regime": {
-    "label": "CORRECTION",
-    "score": 0
    }
   }
  ]
