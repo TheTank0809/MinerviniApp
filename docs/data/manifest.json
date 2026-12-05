@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-05T18:20:55.103835Z",
+ "generated_at": "2026-12-05T19:26:37.448173Z",
  "sample": false,
  "screens": [
+  {
+   "universe": "global",
+   "screen": "growth-screener",
+   "label": "Growth Screener",
+   "short": "GR",
+   "universe_label": "Global",
+   "counts": {
+    "active": 157,
+    "new": 25,
+    "dropped": 2,
+    "errors": 22
+   },
+   "regime": {
+    "label": "CORRECTION",
+    "score": 1
+   }
+  },
   {
    "universe": "india",
    "screen": "minervini-filter",
@@ -37,23 +54,6 @@
     "score": 5
    },
    "error": "screener.in returned 404 for https://www.screener.in/screens/873628/growth-screener/?page=1. Saved screens are private, so screener.in returns 404 rather than 403 once your SCREENER_SESSIONID has expired \u2014 this is almost always an expired session rather than a bad URL. Grab a fresh sessionid cookie and update the SCREENER_SESSIONID secret. If that doesn't fix it, double-check the screen's URL/slug hasn't changed on screener.in."
-  },
-  {
-   "universe": "global",
-   "screen": "growth-screener",
-   "label": "Growth Screener",
-   "short": "GR",
-   "universe_label": "Global",
-   "counts": {
-    "active": 156,
-    "new": 31,
-    "dropped": 4,
-    "errors": 23
-   },
-   "regime": {
-    "label": "CORRECTION",
-    "score": 1
-   }
   },
   {
    "universe": "india-nifty",
