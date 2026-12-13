@@ -426,6 +426,18 @@
    "score": 62,
    "bucket": "WATCH",
    "price": 152.35
+  },
+  {
+   "date": "2026-12-11",
+   "score": null,
+   "bucket": null,
+   "price": 148.12
+  },
+  {
+   "date": "2026-12-13",
+   "score": 59,
+   "bucket": "AVOID",
+   "price": 148.12
   }
  ],
  "price_backfilled": true
